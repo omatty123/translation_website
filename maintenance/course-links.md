@@ -14,7 +14,7 @@ The old links return HTTP 200 but contain a Course Access Notice and a redirect 
 
 The replacement pages identify Dongguk University's K-Academic Expansion institute as the operator and list course operation through December 31, 2026. Future offerings may have different IDs; search the exact Korean title on K-MOOC when updating. Remove obsolete tracking parameters. Update the visible checked date only after verifying all six linked pages.
 
-The course panel uses square thumbnails of the official course artwork, alongside readable bilingual titles. Original screenshot assets remain in the repository.
+The course panel uses wide thumbnails of the official course artwork, alongside readable bilingual titles. Original screenshot assets remain in the repository.
 
 Buddhist Ethics and Modern Society (불교윤리와 현대사회) was added with the verified current page https://www.kmooc.kr/view/course/detail/19663.
 

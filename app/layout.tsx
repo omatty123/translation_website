@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "Banglangdang Translations",
     images: [
       {
-        url: "/og-image-hanok.png",
+        url: "/og-image-hanok.jpg",
         width: 1200,
         height: 630,
         alt: "Banglangdang Translations",
@@ -34,8 +34,19 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/og-image-hanok.png"],
+    images: ["/og-image-hanok.jpg"],
   },
+};
+
+const person = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Matty Wegehaupt",
+  alternateName: "오상진",
+  url: "https://banglangdang.vercel.app",
+  image: "https://banglangdang.vercel.app/og-image-hanok.jpg",
+  jobTitle: "Korean–English translator and editor",
+  knowsLanguage: ["en", "ko"],
 };
 
 export default function RootLayout({
@@ -47,6 +58,10 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${geistSans.variable} ${manrope.variable}`}>
         {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }}
+        />
       </body>
     </html>
   );

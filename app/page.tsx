@@ -1,4 +1,5 @@
 import Image from "next/image";
+import EmailLink from "./email-link";
 import portrait from "@/public/matty-wegehaupt.webp";
 import library from "@/public/tripitaka-library.webp";
 import pure from "@/public/malgohyangi.png";
@@ -25,6 +26,8 @@ function Arrow({ diagonal = false }: { diagonal?: boolean }) {
   );
 }
 
+const external = { target: "_blank", rel: "noopener noreferrer" };
+
 const books = [
   {
     title: "Hyech’o’s “Like the Moon through the Clouds”",
@@ -47,16 +50,6 @@ const books = [
     action: "Book details",
   },
   {
-    title: "May All Beings Be Happy",
-    image: happy,
-    imageAlt: "Cover of May All Beings Be Happy",
-    detail:
-      "Dharma sayings of Beop Jeong, edited by Shiva Ryu and translated by Matty Wegehaupt.",
-    credit: "The Good Life · 2006",
-    href: "https://www.amazon.com/May-All-Beings-Happy-English/dp/8995757736",
-    action: "Book details",
-  },
-  {
     title: "Hyecho’s Memoirs of a Pilgrimage to the Five Indian Kingdoms",
     image: hyecho,
     imageAlt: "Cover of Accounts of a Pilgrimage, Monuments, and Eminent Monks",
@@ -65,6 +58,16 @@ const books = [
     credit: "Collected Works of Korean Buddhism · Vol. 10 · 2012",
     href: "https://www.buddhistelibrary.org/en/albums/central/Dhamma_books/10_Culture_web.pdf#page=35",
     action: "Read the volume · PDF",
+  },
+  {
+    title: "May All Beings Be Happy",
+    image: happy,
+    imageAlt: "Cover of May All Beings Be Happy",
+    detail:
+      "Dharma sayings of Beop Jeong, edited by Shiva Ryu and translated by Matty Wegehaupt.",
+    credit: "The Good Life · 2006",
+    href: "https://www.amazon.com/May-All-Beings-Happy-English/dp/8995757736",
+    action: "Book details",
   },
 ];
 
@@ -131,34 +134,41 @@ export default function Home() {
       <main id="main">
         <section className="intro wrap" aria-labelledby="intro-heading">
           <div className="intro-copy">
-            <h1 id="intro-heading">Matty Wegehaupt</h1>
-            <p className="korean-name" lang="ko">
-              오상진
-            </p>
+            <div className="intro-id">
+              <Image
+                className="portrait"
+                src={portrait}
+                alt="Matty Wegehaupt"
+                priority
+                sizes="88px"
+              />
+              <div>
+                <h1 id="intro-heading">Matty Wegehaupt</h1>
+                <p className="korean-name" lang="ko">
+                  오상진
+                </p>
+              </div>
+            </div>
             <p className="intro-role">
               Korean–English translation &amp; editing
             </p>
             <p className="intro-description">
-              I translate Korean Buddhist writing and literature into English.
-              My work spans books, academic research, and courses—making these
-              texts available to new readers.
+              I translate Korean Buddhist writing and literature into English:
+              books, academic research, and course materials.
             </p>
             <div className="intro-actions">
-              <a className="button" href="#translations">
-                Explore my work <Arrow />
-              </a>
-              <a className="text-link" href="mailto:omatty@gmail.com">
-                Get in touch <Arrow diagonal />
-              </a>
+              <EmailLink className="text-link" label="Email me" />
             </div>
           </div>
-          <Image
-            className="portrait"
-            src={portrait}
-            alt="Matty Wegehaupt"
-            priority
-            sizes="(max-width: 500px) 108px, (max-width: 700px) 150px, (max-width: 1000px) 200px, 244px"
-          />
+          <figure className="intro-photo">
+            <Image
+              src={library}
+              alt="Rows of wooden printing blocks inside the Tripitaka Koreana library hall"
+              priority
+              sizes="(max-width: 700px) 100vw, 560px"
+            />
+            <figcaption>Tripitaka Koreana library hall</figcaption>
+          </figure>
         </section>
         <section
           id="translations"
@@ -167,10 +177,6 @@ export default function Home() {
         >
           <div className="section-heading">
             <h2 id="translations-heading">Selected translations</h2>
-            <p>
-              Books and contributions on Korean Buddhist thought, practice, and
-              life.
-            </p>
           </div>
           <div className="book-grid">
             {books.map((book) => (
@@ -184,17 +190,39 @@ export default function Home() {
                 </div>
                 <div className="book-copy">
                   <h3>
-                    <a href={book.href}>{book.title}</a>
+                    <a href={book.href} {...external}>
+                      {book.title}
+                    </a>
                   </h3>
                   <p className="book-detail">{book.detail}</p>
                   <p className="publication-credit">{book.credit}</p>
-                  <a className="text-link" href={book.href}>
+                  <a className="text-link" href={book.href} {...external}>
                     {book.action} <Arrow diagonal />
                   </a>
                 </div>
               </article>
             ))}
           </div>
+          <article className="article-row">
+            <div>
+              <h3>
+                The Activities and Significance of Temple Fraternities in Late
+                Chosŏn Buddhism
+              </h3>
+              <p>Sangkil Han · Translated by Matty Wegehaupt</p>
+              <p className="publication-credit">
+                <cite>Journal of Korean Religions</cite> 3, no. 1 · 2012 · pp.
+                29–63
+              </p>
+            </div>
+            <a
+              className="text-link"
+              href="/temple-fraternities.pdf"
+              {...external}
+            >
+              Read article · PDF <Arrow diagonal />
+            </a>
+          </article>
         </section>
         <section
           id="current"
@@ -222,8 +250,9 @@ export default function Home() {
               <a
                 className="text-link"
                 href="https://omatty123.github.io/MontafonMoonlight/"
+                {...external}
               >
-                Read the serialization <Arrow />
+                Read the serialization <Arrow diagonal />
               </a>
             </div>
           </div>
@@ -235,10 +264,6 @@ export default function Home() {
         >
           <div className="section-heading">
             <h2 id="courses-heading">Course translations</h2>
-            <p>
-              Seven translations for Dongguk University’s K-MOOC courses on
-              Korean Buddhism.
-            </p>
           </div>
           <ul className="course-grid">
             {courses.map((course) => (
@@ -246,13 +271,14 @@ export default function Home() {
                 <a
                   className="course"
                   href={`https://www.kmooc.kr/view/course/detail/${course.id}`}
+                  {...external}
                 >
                   <Image
                     src={course.image}
                     alt=""
-                    width={68}
-                    height={68}
-                    sizes="68px"
+                    width={96}
+                    height={57}
+                    sizes="96px"
                   />
                   <span className="course-copy">
                     <span className="course-title">{course.title}</span>
@@ -271,66 +297,34 @@ export default function Home() {
               <h3>Travel and Buddhism in Chosŏn and the Modern Era</h3>
               <p lang="ko">조선과 근대의 여행과 불교</p>
             </div>
-            <p>
-              Translation completed.<span>Public course link pending.</span>
-            </p>
+            <p>Forthcoming</p>
           </div>
           <div className="course-footer">
-            <p>Six public course links · Checked September 6, 2026</p>
+            <p>
+              Seven translations for Dongguk University’s K-MOOC courses on
+              Korean Buddhism.
+            </p>
             <a
               className="text-link"
               href="https://www.kmooc.kr/view/course/institution/kaep_dongguk"
+              {...external}
             >
               Browse Dongguk’s catalog <Arrow diagonal />
             </a>
           </div>
         </section>
         <section
-          className="academic wrap section"
-          aria-labelledby="academic-heading"
-        >
-          <div className="section-heading">
-            <h2 id="academic-heading">Academic translation</h2>
-          </div>
-          <article className="article-row">
-            <div>
-              <h3>
-                The Activities and Significance of Temple Fraternities in Late
-                Chosŏn Buddhism
-              </h3>
-              <p>Sangkil Han · Translated by Matty Wegehaupt</p>
-              <p className="publication-credit">
-                <cite>Journal of Korean Religions</cite> 3, no. 1 · 2012 · pp.
-                29–63
-              </p>
-            </div>
-            <a className="text-link" href="/temple-fraternities.pdf">
-              Read article · PDF <Arrow diagonal />
-            </a>
-          </article>
-        </section>
-        <section
           id="contact"
           className="contact wrap"
           aria-labelledby="contact-heading"
         >
-          <figure className="library-photo">
-            <Image
-              src={library}
-              alt="Rows of wooden printing blocks inside the Tripitaka Koreana library hall"
-              sizes="(max-width: 700px) 100vw, 480px"
-            />
-            <figcaption>Tripitaka Koreana library hall</figcaption>
-          </figure>
           <div className="contact-copy">
-            <h2 id="contact-heading">Let’s work together.</h2>
+            <h2 id="contact-heading">Contact</h2>
             <p>
               For translation, editing, and collaboration on Korean Buddhist
               writing and literature, I’d be glad to hear from you.
             </p>
-            <a className="email-link" href="mailto:omatty@gmail.com">
-              omatty@gmail.com <Arrow diagonal />
-            </a>
+            <EmailLink className="email-link" />
           </div>
         </section>
       </main>
