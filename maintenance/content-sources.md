@@ -23,3 +23,7 @@ The existing six K-MOOC URLs and seventh pending entry are preserved. Their disp
 - The old article screenshot and earlier social-preview artwork remain in the repository for history; the article now uses an accessible text citation and the same PDF.
 
 The introductory prose summarizes the work already publicly listed. It adds no biographical credentials, client endorsements, availability claims, or private material.
+
+## About (added November 14, 2026)
+
+The About paragraph states four facts, each taken from the master CV (`Matthew Wegehaupt_CV_2026.docx`): Instructor, East Asian Studies, Lawrence University, 2007 to present; Master of Arts degrees in Asian Studies from the University of California–Berkeley and the University of Michigan–Ann Arbor; Fulbright Fellowship for research in South Korea, 2006–2007; Managing Editor, _Journal of Korean Religions_, 2008–2018. “Hall of wanderers” is Matty’s own gloss of Banglangdang, given November 14, 2026.

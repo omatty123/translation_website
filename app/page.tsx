@@ -318,6 +318,21 @@ export default function Home() {
           className="contact wrap"
           aria-labelledby="contact-heading"
         >
+          <div className="about-copy">
+            <h2>About</h2>
+            <p>
+              I have taught East Asian Studies at Lawrence University in
+              Appleton, Wisconsin, since 2007. I studied Asian Studies at the
+              University of California, Berkeley, and the University of
+              Michigan, and held a Fulbright fellowship in South Korea in
+              2006–2007. From 2008 to 2018 I was managing editor of the{" "}
+              <cite>Journal of Korean Religions</cite>.
+            </p>
+            <p>
+              Banglangdang (<span lang="ko">방랑당</span>) means “hall of
+              wanderers.”
+            </p>
+          </div>
           <div className="contact-copy">
             <h2 id="contact-heading">Contact</h2>
             <p>

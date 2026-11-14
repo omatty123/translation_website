@@ -446,9 +446,19 @@ cite {
   white-space: nowrap;
 }
 .contact {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
   border: 1px solid var(--line);
   margin-top: 4px;
   margin-bottom: 38px;
+}
+.about-copy {
+  padding: 28px 32px;
+  border-right: 1px solid var(--line);
+}
+.about-copy p {
+  margin-top: 10px;
+  max-width: 62ch;
 }
 .contact-copy {
   padding: 28px 32px;
@@ -608,7 +618,12 @@ cite {
     gap: 12px;
   }
   .contact {
+    grid-template-columns: 1fr;
     margin-bottom: 24px;
+  }
+  .about-copy {
+    padding: 22px 20px 4px;
+    border-right: 0;
   }
   .contact-copy {
     padding: 22px 20px 24px;
@@ -739,8 +754,13 @@ cite {
     grid-template-columns: 1fr;
   }
   .contact {
+    grid-template-columns: 1fr;
     border: 0;
     margin: 0;
+  }
+  .about-copy {
+    padding: 14pt 0 0;
+    border: 0;
   }
   .contact-copy {
     padding: 14pt 0;
