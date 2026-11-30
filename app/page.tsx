@@ -128,6 +128,7 @@ export default function Home() {
           <a href="#translations">Translations</a>
           <a href="#current">Current work</a>
           <a href="#courses">Courses</a>
+          <a href="/bibliography">Bibliography</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
