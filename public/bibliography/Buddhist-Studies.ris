@@ -1,62 +1,3 @@
-TY  - CONF
-TI  - 간화선, 그 원리와 구조 (Ganhwa Seon, Its Principle and Structure)
-PY  - 2011
-M3  - Conference proceedings
-PB  - 동국대학교 불교학술원 종학연구소
-CY  - 서울
-KW  - Secondary Scholarship
-ER  -
-
-TY  - JFULL
-TI  - Templestay, vol. 4, no. 3: Buddhist Festivals
-PY  - 2015
-M3  - Periodical issue
-PB  - Cultural Corps of Korean Buddhism
-CY  - Seoul
-VL  - 4
-IS  - 3
-KW  - Primary Sources
-ER  -
-
-TY  - JFULL
-TI  - 불교학술원, no. 9
-PY  - 2017
-DA  - 2017/12/31
-M3  - Periodical issue
-PB  - 동국대학교 불교학술원 불교기록문화유산아카이브(ABC)사업단
-CY  - 서울
-IS  - 9
-KW  - Primary Sources
-ER  -
-
-TY  - CONF
-TI  - 제81차 포교종책연찬회 자료집: 전법의 관점에서 보는 불교명상
-PY  - 2023
-DA  - 2023/07/19
-M3  - Conference proceedings
-PB  - 대한불교조계종 포교원 포교연구실
-CY  - 서울
-KW  - Primary Sources
-ER  -
-
-TY  - GEN
-TI  - 영문 불교용어집
-PY  - [2018]
-M3  - Handout
-PB  - 대한불교조계종 (Jogye Order of Korean Buddhism)
-KW  - Reference Works
-KW  - Buddhist terminology
-UR  - https://www.buddhism.or.kr/board/file_down.php?baidx=248091
-ER  -
-
-TY  - PAMP
-TI  - Selected Works of Korean Buddhism
-PY  - [2023]
-M3  - Pamphlet
-PB  - Jogye Order of Korean Buddhism
-KW  - Reference Works
-ER  -
-
 TY  - BOOK
 ED  - Anderl, Christoph
 TI  - Zen Buddhist Rhetoric in China, Korea, and Japan
@@ -84,6 +25,7 @@ KW  - Primary Sources
 KW  - Beopjeong
 KW  - Modern Korea
 KW  - Primary sources in translation
+UR  - https://beopjeonghak.vercel.app/may-all-beings-be-happy.html
 N1  - Edited by Shiva Ryu. Translated by Matty Wegehaupt, who also wrote the introduction.
 ER  -
 
@@ -99,48 +41,8 @@ KW  - Primary Sources
 KW  - Beopjeong
 KW  - Modern Korea
 KW  - Primary sources in translation
+UR  - https://beopjeonghak.vercel.app/pure-and-fragrant.html
 N1  - Translated with an introduction by Matty Wegehaupt. First hardcover edition, 2021.
-ER  -
-
-TY  - BOOK
-A4  - Broughton, Jeffrey L.
-A4  - Watanabe, Elise Yoko
-TI  - Core Texts of the Sŏn Approach: A Compendium of Korean Sŏn (Chan) Buddhism
-PY  - 2021
-PB  - Oxford University Press
-CY  - New York
-SN  - 9780197530542
-DO  - 10.1093/oso/9780197530542.001.0001
-KW  - Primary Sources
-KW  - Korean Seon
-KW  - primary texts
-KW  - Primary sources in translation
-UR  - https://doi.org/10.1093/oso/9780197530542.001.0001
-N1  - The title page credits Jeffrey L. Broughton with Elise Yoko Watanabe.
-ER  -
-
-TY  - JOUR
-AU  - Buswell, Robert E., Jr.
-TI  - Chinul’s Ambivalent Critique of Radical Subitism in Korean Sŏn
-PY  - 1989
-JO  - Journal of the International Association of Buddhist Studies
-VL  - 12
-IS  - 2
-SP  - 20
-EP  - 44
-KW  - Secondary Scholarship
-ER  -
-
-TY  - BOOK
-AU  - Buswell, Robert E., Jr.
-TI  - The Zen Monastic Experience: Buddhist Practice in Contemporary Korea
-PY  - 1992
-PB  - Princeton University Press
-CY  - Princeton, NJ
-SN  - 0691074070
-KW  - Secondary Scholarship
-KW  - Modern Korea
-KW  - Monastic life
 ER  -
 
 TY  - CHAP
@@ -160,6 +62,18 @@ KW  - Hyujeong
 KW  - Buddhist–Ruist relations
 UR  - https://doi.org/10.1163/9781684173310_006
 N1  - On p. 147 Hyujeong criticizes monks who cultivate literary contacts to collect poems from prominent men.
+ER  -
+
+TY  - JOUR
+AU  - Buswell, Robert E., Jr.
+TI  - Chinul’s Ambivalent Critique of Radical Subitism in Korean Sŏn
+PY  - 1989
+JO  - Journal of the International Association of Buddhist Studies
+VL  - 12
+IS  - 2
+SP  - 20
+EP  - 44
+KW  - Secondary Scholarship
 ER  -
 
 TY  - BOOK
@@ -187,6 +101,18 @@ KW  - Reference
 KW  - Buddhist terminology
 UR  - https://press.princeton.edu/books/ebook/9781400848058/the-princeton-dictionary-of-buddhism-pdf
 N1  - The publisher dates publication to November 24, 2013. The copyright page reads 2014.
+ER  -
+
+TY  - BOOK
+AU  - Buswell, Robert E., Jr.
+TI  - The Zen Monastic Experience: Buddhist Practice in Contemporary Korea
+PY  - 1992
+PB  - Princeton University Press
+CY  - Princeton, NJ
+SN  - 0691074070
+KW  - Secondary Scholarship
+KW  - Modern Korea
+KW  - Monastic life
 ER  -
 
 TY  - JOUR
@@ -323,21 +249,21 @@ KW  - Korea
 KW  - Primary sources in translation
 ER  -
 
-TY  - CHAP
-ED  - de Bary, Wm. Theodore
-ED  - Bloom, Irene
-TI  - The Introduction of Buddhism
-PY  - 1999
-T2  - Sources of Chinese Tradition, vol. 1: From Earliest Times to 1600
-PB  - Columbia University Press
+TY  - BOOK
+A4  - Broughton, Jeffrey L.
+A4  - Watanabe, Elise Yoko
+TI  - Core Texts of the Sŏn Approach: A Compendium of Korean Sŏn (Chan) Buddhism
+PY  - 2021
+PB  - Oxford University Press
 CY  - New York
-SP  - 415
-EP  - 432
+SN  - 9780197530542
+DO  - 10.1093/oso/9780197530542.001.0001
 KW  - Primary Sources
-KW  - China
-KW  - Primary texts
+KW  - Korean Seon
+KW  - primary texts
 KW  - Primary sources in translation
-N1  - Chapter 15 of the second edition.
+UR  - https://doi.org/10.1093/oso/9780197530542.001.0001
+N1  - The title page credits Jeffrey L. Broughton with Elise Yoko Watanabe.
 ER  -
 
 TY  - JOUR
@@ -555,21 +481,6 @@ KW  - Primary sources in translation
 N1  - Hardcover first edition December 31, 2022; ebook edition December 15, 2023 (ebook ISBN 9791193454206).
 ER  -
 
-TY  - JOUR
-AU  - Jorgensen, John
-TI  - Ssanggye-sa and Local Buddhist History: Propaganda and Relics in a Struggle for Survival, 1850s-1930s
-PY  - 2008
-JO  - Seoul Journal of Korean Studies
-VL  - 21
-IS  - 1
-SP  - 87
-EP  - 127
-KW  - Secondary Scholarship
-KW  - Ssanggye-sa
-KW  - relics
-KW  - colonial Korea
-ER  -
-
 TY  - BOOK
 ED  - Jorgensen, John
 A4  - Uhlmann, Patrick R.
@@ -633,6 +544,21 @@ KW  - Korean primary texts
 KW  - Primary sources in translation
 KW  - Seon and doctrine
 UR  - https://www.international.ucla.edu/media/files/08_Seon-Dialogues_web-nf-uys.pdf
+ER  -
+
+TY  - JOUR
+AU  - Jorgensen, John
+TI  - Ssanggye-sa and Local Buddhist History: Propaganda and Relics in a Struggle for Survival, 1850s-1930s
+PY  - 2008
+JO  - Seoul Journal of Korean Studies
+VL  - 21
+IS  - 1
+SP  - 87
+EP  - 127
+KW  - Secondary Scholarship
+KW  - Ssanggye-sa
+KW  - relics
+KW  - colonial Korea
 ER  -
 
 TY  - JOUR
@@ -702,23 +628,6 @@ ER  -
 
 TY  - JOUR
 AU  - Kim, Sung-Eun T.
-TI  - The Re-emergence of Chosŏn Buddhism in the 17th Century: A Question of Institutional Development and Legitimation
-PY  - 2019
-JO  - Journal of Korean Religions
-VL  - 10
-IS  - 2
-SP  - 221
-EP  - 246
-DO  - 10.1353/jkr.2019.0011
-KW  - Secondary Scholarship
-KW  - Hyujeong
-KW  - Buddhist–Ruist relations
-UR  - https://doi.org/10.1353/jkr.2019.0011
-N1  - Pp. 231–232 discuss the memorial inscription for Hyujeong.
-ER  -
-
-TY  - JOUR
-AU  - Kim, Sung-Eun T.
 TI  - Review of Salvaging Buddhism to Save Confucianism in Chosŏn Korea (1392–1910), by Gregory N. Evon
 PY  - 2024
 JO  - International Journal of Buddhist Thought & Culture
@@ -733,6 +642,23 @@ KW  - Joseon
 KW  - Buddhist–Ruist relations
 UR  - https://doi.org/10.16893/IJBTC.2024.06.34.1.207
 N1  - Book review. Subject: Chosŏn Buddhism and Confucian literary culture.
+ER  -
+
+TY  - JOUR
+AU  - Kim, Sung-Eun T.
+TI  - The Re-emergence of Chosŏn Buddhism in the 17th Century: A Question of Institutional Development and Legitimation
+PY  - 2019
+JO  - Journal of Korean Religions
+VL  - 10
+IS  - 2
+SP  - 221
+EP  - 246
+DO  - 10.1353/jkr.2019.0011
+KW  - Secondary Scholarship
+KW  - Hyujeong
+KW  - Buddhist–Ruist relations
+UR  - https://doi.org/10.1353/jkr.2019.0011
+N1  - Pp. 231–232 discuss the memorial inscription for Hyujeong.
 ER  -
 
 TY  - JOUR
@@ -818,23 +744,6 @@ KW  - Korean Buddhism
 KW  - Travel and history
 UR  - https://doi.org/10.1353/jkr.2014.0014
 N1  - Translated by Se-Woong Koo. Examines tensions between literati travelers and Buddhist or shamanic understandings of mountains.
-ER  -
-
-TY  - CHAP
-ED  - Lee, Peter H.
-ED  - de Bary, Wm. Theodore
-TI  - The Introduction of Buddhism
-PY  - 1997
-T2  - Sources of Korean Tradition, vol. 1: From Early Times Through the Sixteenth Century
-PB  - Columbia University Press
-CY  - New York
-SP  - 34
-EP  - 56
-KW  - Primary Sources
-KW  - Korea
-KW  - Primary texts
-KW  - Primary sources in translation
-N1  - Chapter 3.
 ER  -
 
 TY  - BOOK
@@ -938,6 +847,31 @@ ER  -
 
 TY  - BOOK
 AU  - McBride, Richard D., II
+TI  - Aspiring to Enlightenment: Pure Land Buddhism in Silla Korea
+PY  - 2020
+PB  - University of Hawai‘i Press
+CY  - Honolulu
+SN  - 9780824882600
+KW  - Secondary Scholarship
+KW  - Silla
+KW  - Pure Land
+ER  -
+
+TY  - JOUR
+AU  - McBride, Richard D., II
+TI  - Conflict over the Identity and Future of Korean Buddhism: The Buddhist Purification Movement, 1954–1970
+PY  - 2024
+JO  - 종교와 문화
+VL  - 46
+SP  - 81
+EP  - 125
+KW  - Secondary Scholarship
+KW  - Modern Korea
+KW  - Monastic reform
+ER  -
+
+TY  - BOOK
+AU  - McBride, Richard D., II
 TI  - Domesticating the Dharma: Buddhist Cults and the Hwaŏm Synthesis in Silla Korea
 PY  - 2008
 PB  - University of Hawai‘i Press
@@ -946,17 +880,6 @@ SN  - 9780824830878
 KW  - Secondary Scholarship
 KW  - Silla
 KW  - Hwaeom
-ER  -
-
-TY  - JOUR
-AU  - McBride, Richard D., II
-TI  - Silla Buddhism and the Hwarang
-PY  - 2010
-JO  - Korean Studies
-VL  - 34
-SP  - 54
-EP  - 89
-KW  - Secondary Scholarship
 ER  -
 
 TY  - BOOK
@@ -994,59 +917,6 @@ ER  -
 
 TY  - JOUR
 AU  - McBride, Richard D., II
-TI  - Must Read Texts for Buddhists and the Modernization of Korean Buddhist Ritual
-PY  - 2019
-JO  - Journal of Korean Religions
-VL  - 10
-IS  - 1
-SP  - 83
-EP  - 122
-DO  - 10.1353/jkr.2019.0003
-KW  - Secondary Scholarship
-KW  - Modern Korean Buddhism
-KW  - ritual
-UR  - https://doi.org/10.1353/jkr.2019.0003
-ER  -
-
-TY  - CHAP
-AU  - McBride, Richard D., II
-ED  - Silk, Jonathan A.
-TI  - Wŏnhyo
-PY  - 2019
-T2  - Brill’s Encyclopedia of Buddhism, vol. II: Lives
-PB  - Brill
-SP  - 913
-EP  - 917
-KW  - Reference Works
-ER  -
-
-TY  - BOOK
-AU  - McBride, Richard D., II
-TI  - Aspiring to Enlightenment: Pure Land Buddhism in Silla Korea
-PY  - 2020
-PB  - University of Hawai‘i Press
-CY  - Honolulu
-SN  - 9780824882600
-KW  - Secondary Scholarship
-KW  - Silla
-KW  - Pure Land
-ER  -
-
-TY  - JOUR
-AU  - McBride, Richard D., II
-TI  - Conflict over the Identity and Future of Korean Buddhism: The Buddhist Purification Movement, 1954–1970
-PY  - 2024
-JO  - 종교와 문화
-VL  - 46
-SP  - 81
-EP  - 125
-KW  - Secondary Scholarship
-KW  - Modern Korea
-KW  - Monastic reform
-ER  -
-
-TY  - JOUR
-AU  - McBride, Richard D., II
 TI  - Laughing at the Human Condition: Humor in Sinitic Buddhism
 PY  - 2025
 JO  - International Journal of Buddhist Thought & Culture
@@ -1064,6 +934,22 @@ ER  -
 
 TY  - JOUR
 AU  - McBride, Richard D., II
+TI  - Must Read Texts for Buddhists and the Modernization of Korean Buddhist Ritual
+PY  - 2019
+JO  - Journal of Korean Religions
+VL  - 10
+IS  - 1
+SP  - 83
+EP  - 122
+DO  - 10.1353/jkr.2019.0003
+KW  - Secondary Scholarship
+KW  - Modern Korean Buddhism
+KW  - ritual
+UR  - https://doi.org/10.1353/jkr.2019.0003
+ER  -
+
+TY  - JOUR
+AU  - McBride, Richard D., II
 TI  - Paegam Sŏngch’ong’s Precious Writings on the Pure Land: A Korean Huayan Advocate’s Seventeenth-Century Treasury of Chinese Pure Land Devotional Narratives
 PY  - 2026
 JO  - Religions
@@ -1077,6 +963,29 @@ KW  - Hwaeom
 KW  - Pure Land
 UR  - https://doi.org/10.3390/rel17020133
 N1  - Article 133.
+ER  -
+
+TY  - JOUR
+AU  - McBride, Richard D., II
+TI  - Silla Buddhism and the Hwarang
+PY  - 2010
+JO  - Korean Studies
+VL  - 34
+SP  - 54
+EP  - 89
+KW  - Secondary Scholarship
+ER  -
+
+TY  - CHAP
+AU  - McBride, Richard D., II
+ED  - Silk, Jonathan A.
+TI  - Wŏnhyo
+PY  - 2019
+T2  - Brill’s Encyclopedia of Buddhism, vol. II: Lives
+PB  - Brill
+SP  - 913
+EP  - 917
+KW  - Reference Works
 ER  -
 
 TY  - BOOK
@@ -1222,6 +1131,14 @@ KW  - Chinese Chan
 KW  - Song dynasty
 ER  -
 
+TY  - PAMP
+TI  - Selected Works of Korean Buddhism
+PY  - [2023]
+M3  - Pamphlet
+PB  - Jogye Order of Korean Buddhism
+KW  - Reference Works
+ER  -
+
 TY  - BOOK
 AU  - Seongcheol
 A4  - Ahn, Juhn Young
@@ -1352,6 +1269,51 @@ KW  - comparative Buddhism
 N1  - 1995 edition. Originally copyrighted in 1993. Associate editors Jan Van Bragt, James W. Heisig, Joseph S. O’Leary, and Paul L. Swanson.
 ER  -
 
+TY  - JFULL
+TI  - Templestay, vol. 4, no. 3: Buddhist Festivals
+PY  - 2015
+M3  - Periodical issue
+PB  - Cultural Corps of Korean Buddhism
+CY  - Seoul
+VL  - 4
+IS  - 3
+KW  - Primary Sources
+ER  -
+
+TY  - CHAP
+ED  - Lee, Peter H.
+ED  - de Bary, Wm. Theodore
+TI  - The Introduction of Buddhism
+PY  - 1997
+T2  - Sources of Korean Tradition, vol. 1: From Early Times Through the Sixteenth Century
+PB  - Columbia University Press
+CY  - New York
+SP  - 34
+EP  - 56
+KW  - Primary Sources
+KW  - Korea
+KW  - Primary texts
+KW  - Primary sources in translation
+N1  - Chapter 3.
+ER  -
+
+TY  - CHAP
+ED  - de Bary, Wm. Theodore
+ED  - Bloom, Irene
+TI  - The Introduction of Buddhism
+PY  - 1999
+T2  - Sources of Chinese Tradition, vol. 1: From Earliest Times to 1600
+PB  - Columbia University Press
+CY  - New York
+SP  - 415
+EP  - 432
+KW  - Primary Sources
+KW  - China
+KW  - Primary texts
+KW  - Primary sources in translation
+N1  - Chapter 15 of the second edition.
+ER  -
+
 TY  - BOOK
 ED  - Tikhonov, Vladimir
 ED  - Brekke, Torkel
@@ -1375,6 +1337,17 @@ CY  - Albany
 KW  - Secondary Scholarship
 ER  -
 
+TY  - JOUR
+AU  - Vermeersch, Sem
+TI  - An Early Korean Version of the Buddha’s Biography
+PY  - 2011
+JO  - Journal of the Oxford Centre for Buddhist Studies
+VL  - 1
+SP  - 197
+EP  - 211
+KW  - Secondary Scholarship
+ER  -
+
 TY  - BOOK
 AU  - Vermeersch, Sem
 TI  - The Power of the Buddhas: The Politics of Buddhism During the Koryŏ Dynasty (918–1392)
@@ -1386,17 +1359,6 @@ SN  - 9780674031883
 KW  - Secondary Scholarship
 KW  - Koryŏ
 KW  - Buddhism and politics
-ER  -
-
-TY  - JOUR
-AU  - Vermeersch, Sem
-TI  - An Early Korean Version of the Buddha’s Biography
-PY  - 2011
-JO  - Journal of the Oxford Centre for Buddhist Studies
-VL  - 1
-SP  - 197
-EP  - 211
-KW  - Secondary Scholarship
 ER  -
 
 TY  - JOUR
@@ -1630,6 +1592,28 @@ UR  - https://www.ssialsori.org/45/?bmode=view&idx=20418765
 N1  - June 1973. Editorial postscript announcing Beopjeong’s appointment to the editorial board. The closing paragraph is signed (均). The unnumbered colophon leaf corresponds to p. 77.
 ER  -
 
+TY  - CONF
+TI  - 간화선, 그 원리와 구조 (Ganhwa Seon, Its Principle and Structure)
+PY  - 2011
+M3  - Conference proceedings
+PB  - 동국대학교 불교학술원 종학연구소
+CY  - 서울
+KW  - Secondary Scholarship
+ER  -
+
+TY  - JOUR
+AU  - 김용태
+TI  - 조선 불교에 미친 보조 지눌의 유풍
+PY  - 2023
+JO  - 철학사상
+VL  - 89
+SP  - 153
+EP  - 181
+DO  - 10.15750/chss.89.202308.005
+KW  - Secondary Scholarship
+UR  - https://doi.org/10.15750/chss.89.202308.005
+ER  -
+
 TY  - JOUR
 AU  - 김용태
 TI  - 청허 휴정과 조선후기 선과 화엄
@@ -1644,19 +1628,6 @@ KW  - Hyujeong
 KW  - Buddhist–Ruist relations
 UR  - https://doi.org/10.18587/bh.2015.12.73.63
 N1  - P. 69 n. 17 identifies the exchange of verse and letters with Yi Hwang, Gi Daeseung and Jo Sik in 청허당집, fasc. 7.
-ER  -
-
-TY  - JOUR
-AU  - 김용태
-TI  - 조선 불교에 미친 보조 지눌의 유풍
-PY  - 2023
-JO  - 철학사상
-VL  - 89
-SP  - 153
-EP  - 181
-DO  - 10.15750/chss.89.202308.005
-KW  - Secondary Scholarship
-UR  - https://doi.org/10.15750/chss.89.202308.005
 ER  -
 
 TY  - JOUR
@@ -1686,6 +1657,102 @@ KW  - Secondary Scholarship
 UR  - https://doi.org/10.23217/jhms.14..202502.002
 ER  -
 
+TY  - JOUR
+AU  - 법정
+TI  - 1974년 1월: 어떤 沒知覺者의 노래
+PY  - 1975
+JO  - 씨알의 소리
+IS  - 40
+SP  - 60
+EP  - 66
+KW  - Primary Sources
+KW  - Beopjeong
+KW  - Modern Korea
+KW  - 씨알의 소리
+UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419189
+N1  - January–February 1975. Poem referring to January 1974 and published in the following year.
+ER  -
+
+TY  - JOUR
+AU  - 법정
+TI  - 1977년을 돌아보며
+PY  - 1977
+JO  - 씨알의 소리
+IS  - 69
+SP  - 23
+EP  - 28
+KW  - Primary Sources
+KW  - Beopjeong
+KW  - Modern Korea
+KW  - 씨알의 소리
+UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419689
+N1  - November–December 1977. Reflection from Buriram for the special feature reviewing 1977.
+ER  -
+
+TY  - JOUR
+AU  - 법정
+TI  - 佛敎에서 본 惡의 문제
+PY  - 1978
+JO  - 씨알의 소리
+IS  - 74
+SP  - 47
+EP  - 55
+KW  - Primary Sources
+KW  - Beopjeong
+KW  - Modern Korea
+KW  - 씨알의 소리
+UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419751
+N1  - June 1978. Contribution on evil from a Buddhist perspective to a special feature on evil.
+ER  -
+
+TY  - JOUR
+AU  - 법정
+TI  - 外貨도 좋지만
+PY  - 1973
+JO  - 씨알의 소리
+IS  - 24
+SP  - 16
+EP  - 19
+KW  - Primary Sources
+KW  - Beopjeong
+KW  - Modern Korea
+KW  - 씨알의 소리
+UR  - https://www.ssialsori.org/45/?bmode=view&idx=20418789
+N1  - July 1973. Editorial committee column on the cost of earning foreign currency through tourism.
+ER  -
+
+TY  - JOUR
+AU  - 법정
+TI  - 悲
+PY  - 1974
+JO  - 씨알의 소리
+IS  - 32
+SP  - 64
+EP  - 72
+KW  - Primary Sources
+KW  - Beopjeong
+KW  - Modern Korea
+KW  - 씨알의 소리
+UR  - https://www.ssialsori.org/45/?bmode=view&idx=20418934
+N1  - April–May 1974. Transcript of Beopjeong’s fourth-anniversary lecture.
+ER  -
+
+TY  - JOUR
+AU  - 법정
+TI  - 某月某日
+PY  - 1977
+JO  - 씨알의 소리
+IS  - 65
+SP  - 42
+EP  - 45
+KW  - Primary Sources
+KW  - Beopjeong
+KW  - Modern Korea
+KW  - 씨알의 소리
+UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419630
+N1  - July 1977. Column written by Beopjeong.
+ER  -
+
 TY  - NEWS
 AU  - 법정
 TI  - 歷史여 되풀이 되지 말라
@@ -1713,22 +1780,6 @@ KW  - Modern Korea
 KW  - 씨알의 소리
 UR  - https://www.ssialsori.org/45/?bmode=view&idx=20418578
 N1  - August 1972. Beopjeong’s contributions to a roundtable on national reunification. The full discussion occupies pp. 34–63. Beopjeong’s remarks appear on pp. 50–52.
-ER  -
-
-TY  - JOUR
-AU  - 법정
-TI  - 外貨도 좋지만
-PY  - 1973
-JO  - 씨알의 소리
-IS  - 24
-SP  - 16
-EP  - 19
-KW  - Primary Sources
-KW  - Beopjeong
-KW  - Modern Korea
-KW  - 씨알의 소리
-UR  - https://www.ssialsori.org/45/?bmode=view&idx=20418789
-N1  - July 1973. Editorial committee column on the cost of earning foreign currency through tourism.
 ER  -
 
 TY  - JOUR
@@ -1763,20 +1814,19 @@ UR  - https://www.ssialsori.org/45/?bmode=view&idx=20418864
 N1  - October 1973. Column on the recorded sayings of Chan Master Zhaozhou.
 ER  -
 
-TY  - JOUR
+TY  - CHAP
 AU  - 법정
-TI  - 悲
-PY  - 1974
-JO  - 씨알의 소리
-IS  - 32
-SP  - 64
-EP  - 72
+TI  - 공동체의 윤리
+PY  - 1978
+T2  - 서 있는 사람들
+PB  - 샘터사
+CY  - 서울
 KW  - Primary Sources
 KW  - Beopjeong
+KW  - Vietnam
 KW  - Modern Korea
-KW  - 씨알의 소리
-UR  - https://www.ssialsori.org/45/?bmode=view&idx=20418934
-N1  - April–May 1974. Transcript of Beopjeong’s fourth-anniversary lecture.
+UR  - http://ebook.cafe24app.com/book/63
+N1  - “The Ethics of Community.” The essay is dated 1973. Sections 1, 2 and 6 discuss Vietnam, including the ceasefire, war profits and responsibility. The book appeared in May 1978.
 ER  -
 
 TY  - JOUR
@@ -1798,38 +1848,6 @@ ER  -
 
 TY  - JOUR
 AU  - 법정
-TI  - 파장
-PY  - 1974
-JO  - 씨알의 소리
-IS  - 37
-SP  - 62
-EP  - 65
-KW  - Primary Sources
-KW  - Beopjeong
-KW  - Modern Korea
-KW  - 씨알의 소리
-UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419014
-N1  - October 1974. Column about the end of a rural market day.
-ER  -
-
-TY  - JOUR
-AU  - 법정
-TI  - 1974년 1월: 어떤 沒知覺者의 노래
-PY  - 1975
-JO  - 씨알의 소리
-IS  - 40
-SP  - 60
-EP  - 66
-KW  - Primary Sources
-KW  - Beopjeong
-KW  - Modern Korea
-KW  - 씨알의 소리
-UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419189
-N1  - January–February 1975. Poem referring to January 1974 and published in the following year.
-ER  -
-
-TY  - JOUR
-AU  - 법정
 TI  - 마하트마 간디의 宗敎
 PY  - 1976
 JO  - 씨알의 소리
@@ -1842,6 +1860,18 @@ KW  - Modern Korea
 KW  - 씨알의 소리
 UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419538
 N1  - November–December 1976. Contribution on Gandhi’s religion to the special feature on Jesus.
+ER  -
+
+TY  - BOOK
+AU  - 법정
+ED  - 류시화
+TI  - 살아 있는 것은 다 행복하라: 법정 잠언집
+PY  - 2006
+PB  - 조화로운삶
+CY  - 서울
+SN  - 9788995757703
+KW  - Primary Sources
+UR  - https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=325551&se=b0&ty=B
 ER  -
 
 TY  - JOUR
@@ -1862,77 +1892,29 @@ ER  -
 
 TY  - JOUR
 AU  - 법정
-TI  - 1977년을 돌아보며
-PY  - 1977
+TI  - 파장
+PY  - 1974
 JO  - 씨알의 소리
-IS  - 69
-SP  - 23
-EP  - 28
+IS  - 37
+SP  - 62
+EP  - 65
 KW  - Primary Sources
 KW  - Beopjeong
 KW  - Modern Korea
 KW  - 씨알의 소리
-UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419689
-N1  - November–December 1977. Reflection from Buriram for the special feature reviewing 1977.
+UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419014
+N1  - October 1974. Column about the end of a rural market day.
 ER  -
 
-TY  - JOUR
-AU  - 법정
-TI  - 某月某日
-PY  - 1977
-JO  - 씨알의 소리
-IS  - 65
-SP  - 42
-EP  - 45
-KW  - Primary Sources
-KW  - Beopjeong
-KW  - Modern Korea
-KW  - 씨알의 소리
-UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419630
-N1  - July 1977. Column written by Beopjeong.
-ER  -
-
-TY  - JOUR
-AU  - 법정
-TI  - 佛敎에서 본 惡의 문제
-PY  - 1978
-JO  - 씨알의 소리
-IS  - 74
-SP  - 47
-EP  - 55
-KW  - Primary Sources
-KW  - Beopjeong
-KW  - Modern Korea
-KW  - 씨알의 소리
-UR  - https://www.ssialsori.org/45/?bmode=view&idx=20419751
-N1  - June 1978. Contribution on evil from a Buddhist perspective to a special feature on evil.
-ER  -
-
-TY  - CHAP
-AU  - 법정
-TI  - 공동체의 윤리
-PY  - 1978
-T2  - 서 있는 사람들
-PB  - 샘터사
+TY  - JFULL
+TI  - 불교학술원, no. 9
+PY  - 2017
+DA  - 2017/12/31
+M3  - Periodical issue
+PB  - 동국대학교 불교학술원 불교기록문화유산아카이브(ABC)사업단
 CY  - 서울
+IS  - 9
 KW  - Primary Sources
-KW  - Beopjeong
-KW  - Vietnam
-KW  - Modern Korea
-UR  - http://ebook.cafe24app.com/book/63
-N1  - “The Ethics of Community.” The essay is dated 1973. Sections 1, 2 and 6 discuss Vietnam, including the ceasefire, war profits and responsibility. The book appeared in May 1978.
-ER  -
-
-TY  - BOOK
-AU  - 법정
-ED  - 류시화
-TI  - 살아 있는 것은 다 행복하라: 법정 잠언집
-PY  - 2006
-PB  - 조화로운삶
-CY  - 서울
-SN  - 9788995757703
-KW  - Primary Sources
-UR  - https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=325551&se=b0&ty=B
 ER  -
 
 TY  - JOUR
@@ -1970,14 +1952,14 @@ ER  -
 TY  - THES
 AU  - 여태동
 TI  - 法頂의 시대정신 형성과 전개과정 연구: <大韓佛敎>(현 <불교신문>) 발표 원고를 중심으로
-PY  - 2020
+PY  - 2021
 PB  - 동방문화대학원대학교
 M3  - PhD dissertation
 KW  - Secondary Scholarship
 KW  - Beopjeong
 KW  - Modern Korea
 UR  - https://www.riss.kr/link?id=T15787677
-N1  - PhD dissertation, submitted December 2020. RISS catalogs the degree in 2021. UCI I804:11101-200000377301. Korean text of the 1966 Vietnam essay at printed pp. 178–179.
+N1  - PhD dissertation, submitted December 2020. RISS records the degree in February 2021. UCI I804:11101-200000377301. Korean text of the 1966 Vietnam essay at printed pp. 178–179.
 ER  -
 
 TY  - JOUR
@@ -1988,11 +1970,11 @@ JO  - 불교문예연구
 VL  - 26
 SP  - 11
 EP  - 45
-DO  - 10.35388/buddhi..26.202512.001
+DO  - 10.35388/buddhi.26..202512.001
 KW  - Secondary Scholarship
 KW  - Beopjeong
 KW  - Modern Korea
-UR  - https://doi.org/10.35388/buddhi..26.202512.001
+UR  - https://doi.org/10.35388/buddhi.26..202512.001
 N1  - December 2025.
 ER  -
 
@@ -2013,20 +1995,14 @@ UR  - https://doi.org/10.33521/jbs.2025.17.1.164
 N1  - A study of fifty early letters, most written to Beopjeong’s cousin 박성직.
 ER  -
 
-TY  - JOUR
-AU  - 이경순
-TI  - 조선 후기 승려의 금강산 유람록 연구: 18세기 허정 법종(虛靜法宗), 19세기 혼원 세환(混元世煥)의 금강산 유람록을 중심으로
-PY  - 2022
-JO  - 불교학연구
-VL  - 73
-SP  - 61
-EP  - 90
-DO  - 10.21482/jbs.73..202212.61
-KW  - Secondary Scholarship
-KW  - Korean Buddhism
-KW  - Travel and history
-UR  - https://doi.org/10.21482/jbs.73..202212.61
-N1  - Compares two monastic travel accounts of Mount Geumgang, by Beopjong and Sehwan.
+TY  - GEN
+TI  - 영문 불교용어집
+PY  - [2018]
+M3  - Handout
+PB  - 대한불교조계종 (Jogye Order of Korean Buddhism)
+KW  - Reference Works
+KW  - Buddhist terminology
+UR  - https://www.buddhism.or.kr/board/file_down.php?baidx=248091
 ER  -
 
 TY  - JOUR
@@ -2043,6 +2019,32 @@ KW  - Korean Buddhism
 KW  - Travel and history
 UR  - https://doi.org/10.20881/skl.2025..78.001
 N1  - Examines three travel essays by the monk Seokjeon Bak Hanyeong.
+ER  -
+
+TY  - JOUR
+AU  - 이경순
+TI  - 조선 후기 승려의 금강산 유람록 연구: 18세기 허정 법종(虛靜法宗), 19세기 혼원 세환(混元世煥)의 금강산 유람록을 중심으로
+PY  - 2022
+JO  - 불교학연구
+VL  - 73
+SP  - 61
+EP  - 90
+DO  - 10.21482/jbs.73..202212.61
+KW  - Secondary Scholarship
+KW  - Korean Buddhism
+KW  - Travel and history
+UR  - https://doi.org/10.21482/jbs.73..202212.61
+N1  - Compares two monastic travel accounts of Mount Geumgang, by Beopjong and Sehwan.
+ER  -
+
+TY  - CONF
+TI  - 제81차 포교종책연찬회 자료집: 전법의 관점에서 보는 불교명상
+PY  - 2023
+DA  - 2023/07/19
+M3  - Conference proceedings
+PB  - 대한불교조계종 포교원 포교연구실
+CY  - 서울
+KW  - Primary Sources
 ER  -
 
 TY  - JOUR
